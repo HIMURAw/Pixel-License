@@ -1,5 +1,13 @@
 {
     "TOKEN": "DISCORD_BOT_TOKEN",
     "CLIENT_ID": "DISCORD_BOT_ID",
-    "LICANCE_WEBHOOK": "DISCORD_CHANNEL_WEBHOOK"
+    "LICENSE_WEBHOOK": "DISCORD_CHANNEL_WEBHOOK",
+    "PORT": 3000,
+    "TRUST_PROXY": false,
+    "DB": {
+        "host": "localhost",
+        "user": "root",
+        "password": "",
+        "database": "licensedb"
+    }
 }

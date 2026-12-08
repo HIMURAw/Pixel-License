@@ -1,17 +1,17 @@
 {
   "name": "pixel-license",
   "version": "1.0.0",
-  "description": "FiveM license discord bot.",
+  "description": "Self-hosted license server for game servers, plugins and bots: licenses managed from Discord, checked over HTTP.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/HIMURAw/Pixel-License.git"
   },
   "author": "HIMURA",
-  "license": "ISC",
+  "license": "Apache-2.0",
   "bugs": {
     "url": "https://github.com/HIMURAw/Pixel-License/issues"
   },
@@ -20,7 +20,18 @@
     "axios": "^1.9.0",
     "discord.js": "^14.19.2",
     "express": "^5.1.0",
-    "mysql2": "^3.14.1",
-    "node-module": "^1.0.1"
-  }
+    "mysql2": "^3.14.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "license",
+    "licensing",
+    "discord-bot",
+    "fivem",
+    "minecraft",
+    "unity",
+    "game-server"
+  ]
 }

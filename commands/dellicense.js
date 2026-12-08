@@ -4,14 +4,14 @@ const { SlashCommandBuilder, EmbedBuilder } = require('@discordjs/builders');
 module.exports = {
     data: new SlashCommandBuilder()
         .setName('removelicense')
-        .setDescription('Removes a license by IP address and username')
+        .setDescription('Removes a license by IP address and server name')
         .addStringOption(option =>
             option.setName('ip')
                 .setDescription('IP address for the license')
                 .setRequired(true))
         .addStringOption(option =>
             option.setName('servername')
-                .setDescription('Username for the license')
+                .setDescription('The licensed server or customer name')
                 .setRequired(true)),
 
     async execute(interaction) {
@@ -36,7 +36,7 @@ module.exports = {
             }
 
             const embed = new EmbedBuilder()
-                .setColor(0xFF0000) // Red color
+                .setColor(0xFF0000)
                 .setTitle('License Removed!')
                 .setDescription(`The license has been successfully removed.`)
                 .addFields(
